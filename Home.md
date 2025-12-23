@@ -2,6 +2,7 @@
 
 ### 프로젝트 기간: 2025.12.22 ~ <br>
 ### [서비스 바로가기 (추가예정...)](your-link)
+### [공용 노션](https://www.notion.so/ryanha/14-2d1b3783f21c80b69101ecf2985a6d4f?source=copy_link)
 
 <br>
 
