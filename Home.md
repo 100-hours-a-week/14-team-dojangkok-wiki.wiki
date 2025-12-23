@@ -81,3 +81,5 @@
 ## 하위 위키 보기
 - [Frontend Wiki 바로가기](https://github.com/100-hours-a-week/14-team-14-fe/wiki)
 - [Backend Wiki 바로가기](https://github.com/100-hours-a-week/14-team-14-be/wiki)
+- [Cloud Wiki 바로가기](https://github.com/100-hours-a-week/14-team-DojangKok-cloud/wiki)
+- [AI Wiki 바로가기]()
