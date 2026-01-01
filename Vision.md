@@ -25,7 +25,7 @@ AI를 통해 계약 전 개인 맞춤형 체크리스트, 쉬운 계약서 요�
 
 (핵심 가치)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-정보격차로 인해 발생하는 불공정 계약 피해와 주택 임대차와 관련된 정보격차를 줄이는 데 기여합니다. <br />
+정보격차로 인해 발생하는 불공정 계약 피해와 정보격차 그 자체를 줄이는 데 기여합니다. <br />
 
 이 서비스는 고객이 임대주택 시장에서 자신의 집을 구하는 과정 전반에 적용하여 다양한 도움을 받을 수 있는 서비스로<br>
 단순히 돕는 것에서 그치치 않고, 정보격차를 해소하는 데에도 기여하여 많은 사람들이 더 똑똑하고 안전하게 집을 구할 수 있도록 돕는 서비스가 될 것입니다.
