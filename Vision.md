@@ -1,7 +1,7 @@
 # 비전
 (업종 / 제품 / 프로젝트 카테고리)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-B2C AI 기반 계약서 검토 서비스에 해당하는<br />
+B2C AI 기반 집구하기 도우미 서비스에 해당하는<br />
 
 (업종 / 제품 / 프로젝트 이름)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -9,11 +9,11 @@ B2C AI 기반 계약서 검토 서비스에 해당하는<br />
 
 (X라는 필요 혹은 X라는 문제)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-주택 임대차 계약을 처음 해보는 <br />
+주택 임대차 계약을 처음하거나 관련 지식/경험이 부족한 <br />
 
 (주요고객)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-2030 사회초년생(대학생, 취준생, 직장인)에게 <br />
+모든 사람들에게 <br />
 
 (대안적인 해결책이나 경쟁사)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -21,11 +21,11 @@ B2C AI 기반 계약서 검토 서비스에 해당하는<br />
 
 (차별성)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-특화된 AI를 통해 자신에게 필요한 특약추천, 계약사항점검, 계약사후관리를 받을 수 있고 <br />
+어려운 법률용어를 최대한 배제하고 AI의 쉬운 해설과 요약으로 계약내용을 주체적으로 이해할 수 있도록 돕고, 자신의 주거상황/라이프스타일에 대한 맞춤형 체크리스트를 제공하여<br />
 
 (핵심 가치)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-사회 초년생의 주택 임대차 계약 불안을 해소하고, 정보격차로 인한 피해를 사전에 예방합니다.<br />
+정보격차로 인해 발생하는 불공정 계약의 피해를 줄이고, 사람들의 관련 지식, 의식수준의 향상을 돕습니다. <br />
 
-이 서비스는 고객이 임대차 계약과정 전반에 적용하여 다양한 도움을 받을 수 있는 통합형 서비스로<br>
-사회초년생의 사회진출을 임대차 계약이라는 부문에서 돕는 사회 공헌적 서비스가 될 것입니다.
+이 서비스는 고객이 임대주택 시장에서 자신의 집을 구하는 과정 전반에 적용하여 다양한 도움을 받을 수 있는 서비스로<br>
+많은 사람들이 더 똑똑하고 안전하게 집을 구할 수 있도록 돕는 서비스가 될 것입니다.
