@@ -21,7 +21,7 @@ B2C AI 기반 집구하기 도우미 서비스에 해당하는<br />
 
 (차별성)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-AI를 통해 계약 전 개인 맞춤형 체크리스트, 쉬운 계약서 요약 및 안전성 검토, 매물 탐색 커뮤니티를 제공하며 <br />
+AI를 통해 계약 전 개인 맞춤형 체크리스트, 쉬운 계약서 요약 및 안전성 검토, 매물 탐색 커뮤니티로 <br />
 
 (핵심 가치)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
