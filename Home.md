@@ -1,8 +1,8 @@
-# 사회 초년생을 위한 AI 기반 주택 임대차 계약 도우미, 도장콕 🤝
+# AI와 함께하는 똑똑한 집구하기, 도장콕 🤝
 
 ### 프로젝트 기간: 2025.12.22 ~ <br>
 ### [서비스 바로가기 (추가예정...)](your-link)
-### [공용 노션](https://www.notion.so/ryanha/14-2d1b3783f21c80b69101ecf2985a6d4f?source=copy_link)
+### [팀 노션](https://www.notion.so/ryanha/14-2d1b3783f21c80b69101ecf2985a6d4f?source=copy_link)
 
 <br>
 
@@ -20,17 +20,15 @@
 
 ## 프로젝트 소개
 - **이름**: 도장콕
-- **목표** : 사회 초년생의 주택 임대차 계약 불안해소, 지식격차로 인한 피해를 사전에 예방함
+- **목표** : AI를 활용하여 ‘주택 임대차 계약’이라는 어려운 도메인에서 정보 격차에 의해 발생하는 세입자들의 피해를 최소화하고, 세입자들의 안전한 집구하기를 기술로서 지원한다.
 
 <br>
 
 ## 주요 기능
-- 기능 1 : (계약 전) 사용자의 주거상황 기반, 맞춤형 특약 추천, 주의사항 정리
-- 기능 2 : (계약 중) 계약서 OCR 기반, 현 계약서 진단 및 주의사항 정리
-- 기능 3 : (계약 중) 계약 전 확인한 주의사항이 현 계약서에 잘 반영되었는 지 검증
-- 기능 4 : (계약 후) 계약서 OCR 기반, 계약 내 주요일정 관리 (월세 납부, 입주, 퇴거 등)
-- 기능 5 : (계약 후) 사회 초년생도 쉽게 이해할 수 있는 쉬운 계약서 요약
-- 기능 6 : (계약 후) 재계약을 위해 필요한 주의사항 진단
+- 기능 1 : "나의 주거환경 / 라이프스타일을 고려한 맞춤형 계약 전 체크리스트" - AI 체크리스트
+- 기능 2 : "내가 실제로 방문했던 집들의 주요 사진과 체크리스트를 한 곳에" - 집노트
+- 기능 3 : "계약서 OCR 기반, 이해하기 어려운 계약서에서 쉽게 이해할 수 있는 쉬운 계약서로" - 쉬운 계약서
+- 기능 4 : "지금은 어떤 매물들이 있나요?" - 임대주택 매물 커뮤니티
 
 <br>
 
@@ -47,13 +45,14 @@
 
 <br>
 
-## 기술 스택 (업데이트 예정...)
+## 기술 스택
 
 | 분류 | 기술 |
 |------|------|
-| Frontend | Ex) React, TypeScript |
-| Backend | Ex) Spring Boot |
-| DevOps | Ex) GitHub Actions, Docker, Nginx, AWS |
+| Frontend | React, TypeScript |
+| Backend | Spring Boot, Java, Spring Data JPA, MySQL, Redis, WebSocket, Kafka, Spring Security, OAuth 2.0, QueryDSL, Spring Rest Docs, Swagger |
+| DevOps | Docker, K8S, AWS, GCP, PLG Stack, Terraform |
+| AI | Python / FastAPI / OpenCV / (VLM 기반)OCR / LLM API / LangChain / RAG, Vector DB(ChromaDB) |
 
 <br>
 
