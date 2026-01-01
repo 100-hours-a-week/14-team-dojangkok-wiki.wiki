@@ -21,11 +21,11 @@ B2C AI 기반 집구하기 도우미 서비스에 해당하는<br />
 
 (차별성)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-어려운 법률용어를 최대한 배제하고 AI의 쉬운 해설과 요약으로 계약내용을 주체적으로 이해할 수 있도록 돕고, 자신의 주거상황/라이프스타일에 대한 맞춤형 체크리스트를 제공하여<br />
+AI를 통해 계약 전 개인 맞춤형 체크리스트, 쉬운 계약서 요약 및 안전성 검토, 매물 탐색 커뮤니티를 제공하며 <br />
 
 (핵심 가치)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-정보격차로 인해 발생하는 불공정 계약의 피해를 줄이고, 사람들의 관련 지식, 의식수준의 향상을 돕습니다. <br />
+정보격차로 인해 발생하는 불공정 계약의 피해를 줄이고, 주택 임대차와 관련된 정보격차를 줄이는 데 기여합니다. <br />
 
 이 서비스는 고객이 임대주택 시장에서 자신의 집을 구하는 과정 전반에 적용하여 다양한 도움을 받을 수 있는 서비스로<br>
-많은 사람들이 더 똑똑하고 안전하게 집을 구할 수 있도록 돕는 서비스가 될 것입니다.
+단순히 돕는 것에서 그치치 않고, 정보격차를 해소하는 데에도 기여하여 많은 사람들이 더 똑똑하고 안전하게 집을 구할 수 있도록 돕는 서비스가 될 것입니다.
