@@ -655,7 +655,7 @@
 
 ### 3주차 - 설계(1)
 <details>
-<summary>2025년 12월 22일 월요일</summary>
+<summary>2026년 01월 05일 월요일</summary>
 # 2026년 1월 5일 월요일
 
 <aside>
