@@ -4,7 +4,7 @@
 B2C AI 기반 집구하기 도우미 서비스에 해당하는<br />
 
 (업종 / 제품 / 프로젝트 이름)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 "도장콕"은<br />
 
 (X라는 필요 혹은 X라는 문제)
