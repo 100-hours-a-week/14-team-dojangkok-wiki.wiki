@@ -787,9 +787,6 @@
 <details>
 <summary>2026년 01월 06일 화요일</summary>
 <aside>
-# 2026년 1월 6일 화요일
-
-<aside>
 💡
 
 **금일 특이사항**
