@@ -26,7 +26,7 @@
 
 
 <details>
-<summary>2025년 12월 23일 월요일</summary>
+<summary>2025년 12월 23일 화요일</summary>
 <aside>
 💡
 
@@ -147,7 +147,7 @@
 </details>
 
 <details>
-<summary>2025년 12월 24일 월요일</summary>
+<summary>2025년 12월 24일 수요일</summary>
 <aside>
 💡
 
@@ -414,7 +414,7 @@
 
 
 <details>
-<summary>2025년 12월 30일 월요일</summary>
+<summary>2025년 12월 30일 화요일</summary>
 <aside>
 💡
 
@@ -531,7 +531,7 @@
 </details>
 
 <details>
-<summary>2025년 12월 31일 월요일</summary>
+<summary>2025년 12월 31일 수요일</summary>
 <aside>
 💡
 
