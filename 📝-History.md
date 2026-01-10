@@ -1005,7 +1005,7 @@
 </details>
 
 <details>
-<summary>2026년 1월 9일 금요일</summary>
+<summary>2026년 01월 09일 금요일</summary>
 <aside>
 💡
 
