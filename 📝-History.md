@@ -1221,7 +1221,7 @@
 </details>
 
 <details>
-<summary>2026년 1월 13일 화요일</summary>
+<summary>2026년 01월 13일 화요일</summary>
 <aside>
 💡
 
